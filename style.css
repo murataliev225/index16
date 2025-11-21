@@ -1,0 +1,129 @@
+.col-12{
+    height: 7vh;
+    background-color: black;
+}
+
+
+.col-8{
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.col-3{
+    height: 85vh;
+}
+
+.col{
+    height: 2em;
+    background-color: black;
+}
+
+.row{
+    height: 85vh;
+    background-color: black;
+    gap: 5em;
+}
+
+.col-lg-12{
+    height: 70vh;
+    background-color: black;
+}
+
+.col-sm-12{
+    height: 8vh;
+    background-color: black;
+    margin-top: 2em;
+    display: flex;
+    gap: 1em;
+}
+
+.col-md-12{
+    height: 30vh;
+    background-color: black;
+}
+
+.gregre{
+    width: 100rem;
+}
+
+.col-xl-12{
+    height: 50vh;
+    margin-top: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+.col-xl-2{
+    height: 8vh;
+}
+
+.col-12-lg{
+    height: 7vh;
+}
+
+.col-12-xl{
+    height: 5vh;
+    gap: 0.5em;
+    display: flex;
+}
+
+.col-xl-6{
+    height: 5vh;
+    display: flex;
+}
+
+.img{
+    height: 70vh;
+    width: 67vw;
+}
+
+.img1{
+    height: 8vh;
+
+}
+
+.img1:hover{
+    filter: brightness(2);
+}
+
+.img2{
+    height: 30vh;
+}
+
+.button{
+    height: 4vh;
+    color: white;
+    background-color: grey;
+    border-radius: 0.2em;
+    border: none;
+}
+
+.button1{
+    width: 24vw;
+    height: 7vh;
+    background-color: yellow;
+    color: black;
+    border-radius: 0.2em;
+    border: none;
+}
+
+.button2{
+    width: 24vw;
+    height: 7vh;
+    background-color: black;
+    color: white;
+    border-radius: 0.2em;
+    border: none;
+}
+
+.img5{
+    width: 2em;
+    margin-left: 3em;
+}
+
+.img6{
+    width: 2em;
+    margin-left: 1em;
+}
